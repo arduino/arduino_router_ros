@@ -9,7 +9,7 @@ ROS 2 package providing the `arduino_proxy` node to bridge RPC communication bet
 ## 🤖 Architecture Overview
 > ⚠️ COMPATIBILITY: At the moment the [**Arduino® VENTUNO Q™**](https://www.arduino.cc/product-ventuno-q) is the only board supported
 * **MCU side (Arduino):** Runs firmware built with the standalone Arduino RPC library.
-* **MPU side (Linux):** Runs the `arduino_proxy` node in this package to expose MCU RPC interfaces as ROS 2 topics and services.
+* **MPU side (Linux):** Runs the `arduino_proxy` node in this package to expose MCU RPC interfaces as ROS 2 topics, services, and actions.
 
 ---
 
